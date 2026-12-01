@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/recurrence-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-01
+
+### Added
+
+- A property typed `RecurrenceRule` maps to `phil_rrule`, so that its `#[ORM\Column]` names no type: the bundle adds its
+  class to the shared typed field mapper `phil.doctrine.typed_field_mapper`, chained after the application's, once the
+  type is registered. A column that names its `type` keeps it.
+
+### Changed
+
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
 
 ## 0.1.2-alpha - 2026-11-24
 
