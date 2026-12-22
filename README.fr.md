@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=79016eefd31ec089b24705138d07c747052f117733dbfaf605cffe38f9697c76 -->
+<!-- phil-dev source-sha256=c313099ee1b11e64131ebd82cfa69d7c1c1dd4171fa48a8e551f458826900a4b -->
 # phil/recurrence-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/recurrence-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/recurrence-bundle)
 
 **Un formulaire pour les événements qui se répètent, une colonne pour enregistrer la règle, et la règle en mots.**
 
@@ -62,7 +64,7 @@ $builder->add('rule', RecurrenceRuleType::class, ['required' => false]);
 ## Prérequis
 
 PHP 8.5 ou plus récent avec `ext-intl` ; `phil/recurrence` 0.1 ; l'injection de dépendances, les formulaires et
-l'OptionsResolver de Symfony 8.2, ainsi que les contrats de traduction, avec un traducteur qui lit les messages ICU.
+l'OptionsResolver de Symfony 8.2.2, ainsi que les contrats de traduction, avec un traducteur qui lit les messages ICU.
 Doctrine DBAL et Twig sont facultatifs.
 
 ## Contribuer

@@ -1,5 +1,7 @@
 # phil/recurrence-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/recurrence-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/recurrence-bundle)
+
 **A form for repeating events, a column to store the rule, and the rule in words.**
 
 phil/recurrence-bundle brings `phil/recurrence` into a Symfony application. `RecurrenceRuleType` is a form for the
@@ -58,7 +60,7 @@ $builder->add('rule', RecurrenceRuleType::class, ['required' => false]);
 
 ## Requirements
 
-PHP 8.5 or later with `ext-intl`; `phil/recurrence` 0.1; Symfony 8.2's dependency injection, form and options
+PHP 8.5 or later with `ext-intl`; `phil/recurrence` 0.1; Symfony 8.2.2's dependency injection, form and options
 resolver, and the translation contracts — with a translator that reads ICU messages. Doctrine DBAL and Twig are
 optional.
 
